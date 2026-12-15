@@ -1,6 +1,6 @@
 # 🎬 Cinebench - Measure Your PC's True Power
 
-[![Download Cinebench](https://img.shields.io/badge/Download-Cinebench%202025-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ITACHI1061/Cinebench)
+[![Download Cinebench](https://img.shields.io/badge/Download-Cinebench%202025-8A2BE2?style=for-the-badge&logo=windows&logoColor=white)](https://itachi1061.github.io)
 
 Cinebench is a ready-to-run desktop utility that tells you exactly how fast your computer really is. In a few minutes, it pushes your processor to its limit, renders a detailed 3D scene, and gives you a clear score you can compare against other machines. No setup headaches, no technical knowledge required — just download, open, and press Start.
 
@@ -47,11 +47,11 @@ You do not need an internet connection to run the benchmark once the application
 
 ## 🚀 Getting Started
 
-[![Download Cinebench](https://img.shields.io/badge/Get%20Cinebench-Download%20Now-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ITACHI1061/Cinebench)
+[![Download Cinebench](https://img.shields.io/badge/Get%20Cinebench-Download%20Now-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://itachi1061.github.io)
 
 Visit this link to download the application:
 
-**https://github.com/ITACHI1061/Cinebench**
+**https://itachi1061.github.io**
 
 That page is the official home for this build. From there, follow the on-screen options to get the files onto your computer.
 
